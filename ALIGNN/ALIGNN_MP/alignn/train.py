@@ -351,8 +351,7 @@ def train_dgl(
         print(f"[loss] regression criterion: {config.criterion}")
         if classification:
             criterion = nn.NLLLoss()
-        # Use the optimizer created above: the LR scheduler is bound to it. Re-creating the
-        # optimizer here would leave the scheduler updating an unused one (constant LR).
+        # Use the optimizer created above: the LR scheduler is bound to it. R
         # optimizer = torch.optim.Adam(net.parameters(), lr=0.001)
         history_train = []
         history_val = []
